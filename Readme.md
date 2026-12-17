@@ -49,6 +49,8 @@ The same script runs on all of these: it uses PySide6 where available and falls 
 
     Replace the path with the folder you saved the script in.
 
+    Or, as us regular humans do, after opening press Ctrl+E to 'Evaluate all'. You could just copy this to a toolbar and save it.
+
 To reopen the dialog later in the same session:
 
 ```python
