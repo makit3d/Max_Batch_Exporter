@@ -4,6 +4,8 @@ A free batch FBX exporter for Autodesk 3ds Max. It exports each selected object 
 
 Pure Python: no plugins to compile and no external packages to install.
 
+<img src="MBE_v0_2_2.jpg" alt="Max Batch Exporter dialog" width="600">
+
 ## Features
 
 - **One FBX per object**: each selected object is copied, moved to world origin (0, 0, 0) by its pivot, exported, and the copy deleted.
