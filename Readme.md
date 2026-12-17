@@ -1,4 +1,4 @@
-# Max Batch Exporter
+# 3ds Max - Batch Exporter
 
 A free batch FBX exporter for Autodesk 3ds Max. It exports each selected object to its own FBX file, moved to the world origin by its pivot, without changing your scene.
 
